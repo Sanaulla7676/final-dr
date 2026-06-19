@@ -1,6 +1,10 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-teal-primary: #086b6a;
+  --color-teal-secondary: #044e4d;
+  --color-teal-accent: #f0fafa;
+}
 
 @layer base {
   body {
